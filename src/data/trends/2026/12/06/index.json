@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "slug": "como-optimizar-y-corregir-el-diseno-del-teclado-en-mac",
+      "title": "Cómo optimizar y corregir el diseño del teclado en Mac.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/37005815/pexels-photo-37005815.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "hsbc-se-convierte-en-el-primer-banco-internacional-con-apple-pay-en-india-para-t",
+      "title": "HSBC se convierte en el primer banco internacional con Apple Pay en India para tarjetas Visa y Mastercard.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "el-ipad-air-saltara-al-oled-con-dos-tamanos-de-11-y-13-pulgadas-y-chip-m5",
+      "title": "El iPad Air saltará al OLED con dos tamaños de 11 y 13 pulgadas y chip M5.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-nuevo-anuncio-de-television-sobre-accesibilidad-y-la-crianza-de-ninos-cuando-",
+      "title": "Un nuevo anuncio de televisión sobre accesibilidad y la crianza de niños cuando los padres no lo tienen tan fácil.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7652387/pexels-photo-7652387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-increible-descuento-de-130-en-tus-auriculares-beats-solo-4-y-mas-sorpresas-co",
+      "title": "\"¡Un increíble descuento de 130€ en tus auriculares Beats Solo 4 y más sorpresas con descuentos en AirPods\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12799296/pexels-photo-12799296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "la-duracion-de-la-bateria-del-iphone-18-pro-max-en-un-divertido-nuevo-anuncio-de",
+      "title": "La duración de la batería del iPhone 18 Pro Max en un divertido nuevo anuncio de TV de Apple.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/27307265/pexels-photo-27307265.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-gran-descuento-150-de-descuento-en-el-mac-mini-con-m6-y-un-impresionante-moni",
+      "title": "\"Un gran descuento: 150€ de descuento en el Mac Mini con M6 y un impresionante monitor 4K de 27″ a solo 156€\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/115655/pexels-photo-115655.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
