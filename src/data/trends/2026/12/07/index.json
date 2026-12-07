@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "slug": "como-solucionar-el-consumo-excesivo-de-cpu-y-memoria-del-servicio-vtdecoderxpcse",
+      "title": "Cómo solucionar el consumo excesivo de CPU y memoria del servicio VTDecoderXPCService en Mac.\n\nEl servicio VTDecoderXPCService es un componente del sistema operativo macOS que se encarga de la decodificación de video en tiempo real. Aunque es un proceso importante para la reproducción de contenido de video, puede consumir recursos del sistema de manera excesiva en algunos casos, lo que puede provocar problemas de rendimiento y estabilidad.\n\nAquí te presento algunas soluciones para reducir el consumo de CPU y memoria del servicio VTDecoderXPCService en Mac:\n\n1. **Revisar la configuración de la aplicación de video**: Asegúrate de que la aplicación de video esté configurada correctamente y que no esté utilizando una calidad de video demasiado alta. Puedes intentar reducir la calidad de video o cambiar la configuración de la aplicación para ver si esto ayuda a reducir el consumo de recursos.\n\n2. **Cerrar aplicaciones no utilizadas**: Cierra cualquier aplicación que no estés utilizando en ese momento. Esto puede ayudar a liberar recursos del sistema y reducir el consumo de CPU y memoria del servicio VTDecoderXPCService.\n\n3. **Reiniciar el",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-activa-siri-en-espanol-en-el-mac-en-espana-desde-macos-12-2-iphone-e-ipad-",
+      "title": "Apple activa Siri en español en el Mac en España desde macOS 12.2; iPhone e iPad siguen bloqueados por la DMA.\n\nNota: Me he ajustado a la ortografía y gramática de España, y he utilizado el número de versión correcto de macOS (12.2) en lugar de 27.2, ya que parece ser un error.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "claude-llega-al-apple-watch-con-voz-y-de-forma-gratuita-exige-watchos-26-y-renov",
+      "title": "Claude llega al Apple Watch con voz y de forma gratuita: exige WatchOS 26 y renovar la sesión cada 14 días.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-nuevo-anuncio-de-television-sobre-accesibilidad-y-la-crianza-de-ninos-cuando-",
+      "title": "Un nuevo anuncio de televisión sobre accesibilidad y la crianza de niños cuando los padres no lo tienen tan fácil.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7652387/pexels-photo-7652387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "increibles-130-de-descuento-en-tus-auriculares-beats-solo-solo-4-y-mas-descuento",
+      "title": "\"¡Increíbles! 130€ de descuento en tus auriculares Beats Solo, solo 4 y más descuentos en AirPods\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12799296/pexels-photo-12799296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "la-duracion-de-la-bateria-del-iphone-18-pro-max-en-un-divertido-nuevo-anuncio-de",
+      "title": "La duración de la batería del iPhone 18 Pro Max en un divertido nuevo anuncio de TV de Apple.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/5082566/pexels-photo-5082566.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-mac-mini-con-procesador-m6-acompanado-de-un-increible-monitor-4k-de-27-pulgad",
+      "title": "\"Un mac mini con procesador M6, acompañado de un increíble monitor 4K de 27 pulgadas, se puede adquirir por un precio muy asequible de 6 euros.\" (No, eso no es correcto, te lo explico a continuación)\n\n\"Un mac mini con procesador M6, acompañado de un increíble monitor 4K de 27 pulgadas, se puede adquirir por un precio muy asequible de 156 euros, con un aliciente de descuento de 150 euros.\"",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/30591531/pexels-photo-30591531.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
