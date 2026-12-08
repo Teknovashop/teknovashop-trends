@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "slug": "dispositivos-de-almacenamiento-para-tu-pc-hdd-vs-ssd",
+      "title": "Dispositivos de almacenamiento para tu PC: HDD vs SSD.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/13595109/pexels-photo-13595109.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "como-solucionar-el-consumo-elevado-de-cpu-y-memoria-del-loginwindow-en-mac-otra-",
+      "title": "Cómo solucionar el consumo elevado de CPU y memoria del loginwindow en Mac.\n\nOtra opción podría ser: \n\nCómo reducir el consumo de CPU y memoria del loginwindow en Mac.\n\nAmbas opciones son válidas, pero la primera es un poco más precisa ya que se refiere a solucionar el problema, mientras que la segunda se centra en reducir el consumo.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7615622/pexels-photo-7615622.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "magic-keyboard-con-touch-id-y-teclado-numerico-analisis-y-guia-completa",
+      "title": "Magic Keyboard con Touch ID y teclado numérico: Análisis y guía completa.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/37005815/pexels-photo-37005815.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "solucionar-el-consumo-excesivo-de-cpu-y-memoria-del-vtdecoderxpcservice-en-mac-e",
+      "title": "Solucionar el consumo excesivo de CPU y memoria del VTDecoderXPCService en Mac.\n\nEl VTDecoderXPCService es un servicio de Apple que se encarga de la decodificación de video en la mayoría de los aplicativos y servicios de macOS. Aunque es un servicio importante, su consumo de recursos puede ser excesivo en algunas situaciones, lo que puede afectar el rendimiento del sistema.\n\nAquí te presento algunas soluciones para reducir el consumo de CPU y memoria del VTDecoderXPCService en Mac:\n\n1. **Reinicia el servicio**: A veces, reiniciar el servicio puede resolver el problema. Puedes hacerlo presionando la tecla Command + Option + Esc y seleccionando \"Forzar el cierre\" del VTDecoderXPCService.\n\n2. **Desactiva la decodificación de video**: Si no necesitas la decodificación de video en un determinado aplicativo, puedes desactivarla para reducir el consumo de recursos. Para hacerlo, ve a la configuración del aplicativo y busca la opción de decodificación de video.\n\n3. **Actualiza el sistema operativo**: Asegúrate de que tu sistema operativo esté actual",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/28387802/pexels-photo-28387802.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-activa-siri-en-espanol-en-el-mac-en-espana-desde-macos-12-2-iphone-e-ipad-",
+      "title": "Apple activa Siri en español en el Mac en España desde macOS 12.2; iPhone e iPad siguen bloqueados por la DMA.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-nuevo-anuncio-de-television-sobre-accesibilidad-y-la-crianza-de-ninos-cuando-",
+      "title": "Un nuevo anuncio de televisión sobre accesibilidad y la crianza de niños cuando los padres no lo tienen tan fácil.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7652387/pexels-photo-7652387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "increibles-130-de-descuento-en-tus-auriculares-beats-solo-solo-4-y-mas-descuento",
+      "title": "\"Increíbles, 130€ de descuento en tus auriculares Beats Solo, solo 4, y más descuentos en AirPods\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12799296/pexels-photo-12799296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "la-duracion-de-la-bateria-del-iphone-18-pro-max-en-un-divertido-nuevo-anuncio-de",
+      "title": "La duración de la batería del iPhone 18 Pro Max en un divertido nuevo anuncio de TV de Apple.\n\nNota: Como el modelo 18 Pro Max no existe, asumo que se refiere al modelo 14 Pro Max o a un modelo más reciente. Si necesitas información sobre un modelo específico, por favor proporciona más detalles.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/5082566/pexels-photo-5082566.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
