@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "slug": "guia-completa-de-facetime-continuity-y-camara-de-continuidad",
+      "title": "Guía completa de FaceTime Continuity y cámara de continuidad.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7625848/pexels-photo-7625848.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-contacta-a-algunos-usuarios-del-macbook-pro-oled-de-14-pulgadas-debido-a-m",
+      "title": "Apple contacta a algunos usuarios del MacBook Pro OLED de 14 pulgadas debido a molestias oculares y un parpadeo de 240 Hz.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "almacenamiento-en-tu-pc-hdd-vs-ssd",
+      "title": "Almacenamiento en tu PC: HDD vs SSD.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/13595109/pexels-photo-13595109.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "como-solucionar-el-consumo-elevado-de-cpu-y-memoria-de-loginwindow-en-mac-otra-o",
+      "title": "Cómo solucionar el consumo elevado de CPU y memoria de LoginWindow en Mac.\n\nOtra opción sería: \n\nCómo reducir el consumo de CPU y memoria de LoginWindow en Mac.\n\nTambién se podría expresar de la siguiente manera:\n\nMejorar el rendimiento de LoginWindow en Mac reduciendo el consumo de CPU y memoria.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7615622/pexels-photo-7615622.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-envia-un-1-menos-de-iphones-pero-factura-un-17-mas-debido-a-la-subida-de-p",
+      "title": "Apple envía un 1% menos de iPhones pero factura un 17% más debido a la subida de precios.\n\nOtra opción más natural y habitual en español:\nApple vende un 1% menos de iPhones pero factura un 17% más debido a la subida de precios.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "un-nuevo-anuncio-de-television-sobre-accesibilidad-y-la-crianza-de-ninos-cuando-",
+      "title": "Un nuevo anuncio de televisión sobre accesibilidad y la crianza de niños cuando los padres no lo tienen tan fácil.\n\nOtra opción más natural podría ser:\n\nUn nuevo anuncio de TV sobre accesibilidad y la crianza de niños cuando los padres no lo tienen todo claro.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/6578863/pexels-photo-6578863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "increibles-130-euros-de-descuento-en-tus-auriculares-beats-solo-4-y-mas-descuent",
+      "title": "\"Increíbles, 130 euros de descuento en tus auriculares Beats, solo 4 y más descuentos en AirPods\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12799296/pexels-photo-12799296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
