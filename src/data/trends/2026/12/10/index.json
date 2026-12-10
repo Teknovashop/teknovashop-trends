@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "slug": "apple-planea-presentar-en-la-wwdc-de-2027-un-homepod-con-brazo-robotico-y-pantal",
+      "title": "Apple planea presentar en la WWDC de 2027 un HomePod con brazo robótico y pantalla de 9 pulgadas.\n\nNota: Es importante mencionar que no hay información oficial sobre un dispositivo llamado \"HomeView\" de Apple, por lo que es posible que se refiera a un producto no existente o a un rumor. Sin embargo, si nos basamos en la información proporcionada, el nombre del dispositivo podría ser \"HomePod\" en lugar de \"HomeView\".",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "google-amplia-la-compatibilidad-de-airdrop-con-android-mas-de-70-moviles-y-table",
+      "title": "Google amplía la compatibilidad de AirDrop con Android: más de 70 móviles y tabletas de 12 marcas ya envían archivos a iPhone.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/13709186/pexels-photo-13709186.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-sufre-una-caida-de-5-horas-y-18-minutos-en-app-store-apple-music-tv-itunes",
+      "title": "Apple sufre una caída de 5 horas y 18 minutos en App Store, Apple Music, TV, iTunes Store y Podcasts.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/27307265/pexels-photo-27307265.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "guia-completa-de-facetime-continuidad-y-camara-de-continuidad",
+      "title": "Guía completa de FaceTime Continuidad y Cámara de Continuidad.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7625848/pexels-photo-7625848.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-contacta-a-algunos-usuarios-del-macbook-pro-oled-de-14-pulgadas-debido-a-m",
+      "title": "Apple contacta a algunos usuarios del MacBook Pro OLED de 14 pulgadas debido a molestias oculares y un parpadeo a 240 Hz.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-envia-un-1-menos-de-iphones-pero-factura-un-17-mas-debido-a-la-subida-de-p",
+      "title": "Apple envía un 1% menos de iPhones pero factura un 17% más debido a la subida de precios.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "el-nuevo-anuncio-de-television-aborda-la-accesibilidad-y-la-crianza-de-ninos-cua",
+      "title": "El nuevo anuncio de televisión aborda la accesibilidad y la crianza de niños cuando los padres no lo tienen todo claro.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7652387/pexels-photo-7652387.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "increibles-130-euros-de-descuento-en-tus-auriculares-beats-solo-y-mas-de-4-descu",
+      "title": "Increíbles 130 euros de descuento en tus auriculares Beats Solo y más de 4 descuentos en AirPods.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12799296/pexels-photo-12799296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
