@@ -1,7 +1,7 @@
 ---
 title: "Estos son los Macs que Apple lanzará en el 2027 según Mark Gurman."
 slug: "estos-son-los-macs-que-apple-lanzara-en-el-2027-segun-mark-gurman"
-date: "2026-12-16T02:00:44.144Z"
+date: "2026-12-16T16:50:46.647Z"
 niche: "tecnologia"
 score: 1
 hero: "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"

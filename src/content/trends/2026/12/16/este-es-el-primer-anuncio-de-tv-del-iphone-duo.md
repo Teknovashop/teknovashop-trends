@@ -1,7 +1,7 @@
 ---
 title: "Este es el primer anuncio de TV del iPhone Duo."
 slug: "este-es-el-primer-anuncio-de-tv-del-iphone-duo"
-date: "2026-12-16T02:00:42.828Z"
+date: "2026-12-16T16:50:45.802Z"
 niche: "tecnologia"
 score: 1
 hero: "https://images.pexels.com/photos/6578863/pexels-photo-6578863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"

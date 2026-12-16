@@ -1,7 +1,7 @@
 ---
 title: "El Apple Watch Series 13 podría recibir un rediseño importante tanto en hardware como en software."
 slug: "el-apple-watch-series-13-podria-recibir-un-rediseno-importante-tanto-en-hardware"
-date: "2026-12-16T02:00:43.357Z"
+date: "2026-12-16T16:50:46.219Z"
 niche: "tecnologia"
 score: 1
 hero: "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
