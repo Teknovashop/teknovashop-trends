@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "slug": "apple-redisenara-en-2027-los-tres-modelos-de-apple-watch-desde-la-serie-13-hasta",
+      "title": "Apple rediseñará en 2027 los tres modelos de Apple Watch, desde la serie 13 hasta la SE 4, y centrará WatchOS 8 en la salud.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-lanza-ios-27-3-y-macos-27-3-de-forma-gratuita-con-desbloqueo-facial-en-el-",
+      "title": "Apple lanza iOS 27.3 y macOS 27.3 de forma gratuita, con desbloqueo facial en el iPhone Duo y mejoras en el tiempo de espera en stand by.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-lanza-ios-27-3-en-espana-sin-siri-ai-con-pestanas-verticales-y-standby-ren",
+      "title": "Apple lanza iOS 27.3 en España sin Siri AI, con pestañas verticales y standby renovado.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "este-es-el-primer-anuncio-de-tv-del-iphone-duo",
+      "title": "Este es el primer anuncio de TV del iPhone Duo.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/6578863/pexels-photo-6578863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "el-apple-watch-series-13-podria-recibir-un-rediseno-importante-tanto-en-hardware",
+      "title": "El Apple Watch Series 13 podría recibir un rediseño importante tanto en hardware como en software.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "estos-son-los-macs-que-apple-lanzara-en-el-2027-segun-mark-gurman",
+      "title": "Estos son los Macs que Apple lanzará en el 2027 según Mark Gurman.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "alguien-hace-funcionar-ios-27-en-el-smartphone-de-lucia-dentro-de-gta-6-y-otro-e",
+      "title": "Alguien hace funcionar iOS 27 en el smartphone de Lucía dentro de GTA 6, y otro enciende las luces de su casa desde el juego.\n\nNota: He utilizado la variante de español de España, como solicitaste.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "discord-finalmente-abandona-electron-y-reescribe-su-app-para-react-native-lo-que",
+      "title": "Discord finalmente abandona Electron y reescribe su app para React Native, lo que la hace mucho más rápida.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12483042/pexels-photo-12483042.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
