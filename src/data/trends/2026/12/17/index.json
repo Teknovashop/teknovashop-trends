@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "slug": "cuando-tu-mac-no-reconoce-un-monitor-externo-hay-varias-soluciones-que-puedes-in",
+      "title": "Cuando tu Mac no reconoce un monitor externo, hay varias soluciones que puedes intentar. Aquí te presento algunas de ellas:\n\n1. Revisa la conexión: Asegúrate de que el cable VGA o HDMI esté correctamente conectado al puerto del monitor y al puerto correspondiente en el Mac. Si estás utilizando un adaptador, asegúrate de que esté correctamente conectado también.\n\n2. Revisa el puerto: Asegúrate de que el puerto del Mac esté funcionando correctamente. Puedes intentar conectar el monitor a un puerto diferente para ver si el problema se repite.\n\n3. Reinicia el Mac: A veces, reiniciar el Mac puede resolver el problema. Cierra todas las aplicaciones y reinicia el equipo.\n\n4. Revisa la configuración del Mac: Ve a \"Sistema de arranque\" > \"Monitores\" y asegúrate de que el monitor externo esté seleccionado como dispositivo de pantalla principal.\n\n5. Revisa la configuración del monitor: Asegúrate de que el monitor esté encendido y configurado correctamente. Puedes intentar cambiar el canal o la fuente para ver si el problema se repite.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/30591531/pexels-photo-30591531.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-redisenara-en-2027-los-tres-apple-watch-desde-la-serie-13-hasta-la-se-4-y-",
+      "title": "Apple rediseñará en 2027 los tres Apple Watch, desde la serie 13 hasta la SE 4, y centrará WatchOS 8 en la salud.\n\nNota: Me parece que hay un error en la traducción original. La serie SE no existe, y la serie 4 es una serie específica de Apple Watch. Si se refiere a la Apple Watch Series 4, sería más preciso decirlo de esa manera.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "este-es-el-primer-anuncio-de-tv-del-iphone-duo",
+      "title": "Este es el primer anuncio de TV del iPhone Duo.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/6578863/pexels-photo-6578863.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "el-apple-watch-series-13-podria-recibir-un-rediseno-importante-tanto-en-hardware",
+      "title": "El Apple Watch Series 13 podría recibir un rediseño importante tanto en hardware como en software.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "estos-son-los-macs-que-apple-lanzara-en-el-2027-segun-mark-gurman-nota-es-import",
+      "title": "Estos son los Macs que Apple lanzará en el 2027 según Mark Gurman.\n\nNota: Es importante tener en cuenta que Mark Gurman es un periodista especializado en tecnología y su información a menudo se basa en fuentes anónimas y rumores, por lo que no se puede considerar como información oficial de Apple.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "alguien-hace-funcionar-ios-27-en-el-smartphone-de-lucia-dentro-de-gta-6-y-otro-e",
+      "title": "Alguien hace funcionar iOS 27 en el smartphone de Lucía dentro de GTA 6, y otro enciende las luces de su casa desde el juego.\n\nNota: GTA 6 se refiere a la sexta entrega de la serie de videojuegos Grand Theft Auto, aunque en la actualidad no se ha lanzado oficialmente.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "discord-abandona-finalmente-electron-y-reescribe-su-app-para-react-native-lo-que",
+      "title": "Discord abandona finalmente Electron y reescribe su app para React Native, lo que la hace mucho más rápida.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/12483042/pexels-photo-12483042.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-pide-una-enorme-maqueta-con-todas-sus-series-de-apple-tv",
+      "title": "Apple pide una enorme maqueta con todas sus series de Apple TV.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/5082566/pexels-photo-5082566.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
