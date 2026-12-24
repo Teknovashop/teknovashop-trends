@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "slug": "este-video-explica-con-detalle-como-funcionan-los-airpods-con-camara-que-veremos",
+      "title": "Este vídeo explica con detalle cómo funcionan los AirPods con cámara que veremos en el 2027.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/7625848/pexels-photo-7625848.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "este-es-el-primer-anuncio-de-tv-del-iphone-duo-nota-es-importante-mencionar-que-",
+      "title": "Este es el primer anuncio de TV del iPhone Duo.\n\nNota: Es importante mencionar que no existe un modelo de iPhone llamado \"iPhone Duo\". Es posible que estés refiriéndote al iPhone 4, que era un modelo que se lanzó en 2010 y tenía una pantalla de 3,7 pulgadas, pero no un modelo llamado \"Duo\". Si tienes alguna otra información o contexto, estaré encantado de ayudarte.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/30591531/pexels-photo-30591531.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "el-apple-watch-series-13-podria-recibir-un-rediseno-importante-tanto-en-hardware",
+      "title": "El Apple Watch Series 13 podría recibir un rediseño importante tanto en hardware como en software.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "estos-son-los-macs-que-apple-lanzara-en-el-2027-segun-mark-gurman",
+      "title": "Estos son los Macs que Apple lanzará en el 2027 según Mark Gurman.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/39308937/pexels-photo-39308937.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "alguien-hace-funcionar-ios-27-en-el-smartphone-de-lucia-dentro-de-gta-6-y-otro-e",
+      "title": "Alguien hace funcionar iOS 27 en el smartphone de Lucía dentro de GTA 6, y otro enciende las luces de su casa desde el juego.\n\nNota: En este texto, \"GTA 6\" se refiere a la sexta entrega de la serie de videojuegos Grand Theft Auto.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "discord-finalmente-abandona-electron-y-react-native-reescribiendo-su-aplicacion-",
+      "title": "Discord finalmente abandona Electron y React Native, reescribiendo su aplicación para hacerla mucho más rápida.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/26150603/pexels-photo-26150603.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    },
+    {
+      "slug": "apple-pide-una-enorme-maqueta-con-todas-sus-series-de-apple-tv-nota-en-espana-se",
+      "title": "Apple pide una enorme maqueta con todas sus series de Apple TV.\n\nNota: En España, se utiliza el artículo \"una\" en lugar de \"an enorme\", que es más común en inglés.",
+      "niche": "tecnologia",
+      "score": 1,
+      "hero": "https://images.pexels.com/photos/27307265/pexels-photo-27307265.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200&auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop"
+    }
+  ]
+}
